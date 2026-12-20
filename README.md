@@ -51,6 +51,7 @@ Looking for powerful tools without breaking the bank? This carefully curated lis
 - **[ChatGPT](https://openai.com/chatgpt)**: A free-to-use AI assistant for content creation and coding.  
 - **[Perplexity AI](https://perplexity.ai)**: AI-powered tool for quick and insightful information discovery.  
 - **[FlowGPT](https://flowgpt.com)**: A platform for learning and sharing AI prompts.
+- **[ReMynd](https://remyndai.com)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support..  
 
 ---
 
