@@ -63,6 +63,7 @@ Looking for powerful tools without breaking the bank? This carefully curated lis
 
 ## CRM and HR  
 - **[Zoho CRM](https://www.zoho.com/crm/)**: Free tools to manage sales pipelines and customer relationships.  
+- **[Autotouch AI](https://www.autotouch.ai/)**: AI-first B2B sales engagement platform with Research Tables, 5-provider contact enrichment, and multichannel sequences (try free with 50 credits and live interactive demo, no credit card required).  
 - **[Workday](https://www.workday.com)**: Free tier for HR and financial planning.  
 - **[MokaHR](https://www.mokahr.com)**: Recruitment and HR management.
 
